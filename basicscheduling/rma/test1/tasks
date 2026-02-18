@@ -1,0 +1,4 @@
+#TaskID Period ExecutionTime ArrivalTime
+T1 4 1 0     # High priority (shortest period)
+T2 6 2 0     # Medium priority
+T3 8 2 0     # Low priority (longest period)

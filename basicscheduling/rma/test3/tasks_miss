@@ -1,0 +1,4 @@
+    # TaskID Period ExecutionTime ArrivalTime
+    # High-priority task arrives later and is blocked by a low-priority job
+    T1 5 2 1
+    T2 20 5 0
